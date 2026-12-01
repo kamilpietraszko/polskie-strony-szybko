@@ -41,3 +41,12 @@ export const NAV_SUBPAGE: NavItem[] = NAV.map((item) =>
  * prowadziła w pusty punkt na mapie, nie na wizytówkę.
  */
 export const GOOGLE_PROFILE_URL = "https://maps.google.com/?cid=14920739201140730733";
+
+/**
+ * Profile społecznościowe SCS Web.
+ * Te same adresy idą do stopki (komponent SocialLinks) i do tablicy
+ * `sameAs` w danych strukturalnych na stronie głównej — trzymamy je
+ * w jednym miejscu, żeby nie mogły się rozjechać.
+ */
+export const FACEBOOK_URL = "https://www.facebook.com/scswebpl";
+export const INSTAGRAM_URL = "https://www.instagram.com/scsweb.pl/";
