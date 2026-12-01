@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
 import { MobileBar } from "@/components/scs/MobileBar";
+import { SocialLinks } from "@/components/scs/SocialLinks";
 import { NAV_SUBPAGE, GOOGLE_PROFILE_URL } from "@/lib/nav";
 
 export function PageShell({ children }: { children: ReactNode }) {
@@ -55,6 +56,7 @@ export function PageShell({ children }: { children: ReactNode }) {
                 Strony internetowe w Twojej okolicy
               </a>
             </p>
+            <SocialLinks />
           </div>
           <div className="space-y-1 md:text-right">
             <p className="text-foreground">Kamil Pietraszko</p>
