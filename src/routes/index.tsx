@@ -21,11 +21,12 @@ import { HydroPreview, AutoPreview, DachPreview } from "@/components/scs/DemoPre
 import { ContactForm } from "@/components/scs/ContactForm";
 import { MobileBar } from "@/components/scs/MobileBar";
 import { TESTIMONIALS } from "@/lib/testimonials";
-import { NAV, GOOGLE_PROFILE_URL } from "@/lib/nav";
+import { NAV, GOOGLE_PROFILE_URL, FACEBOOK_URL, INSTAGRAM_URL } from "@/lib/nav";
 import { BRANZE } from "@/lib/branze";
 import { TestimonialCard } from "@/components/scs/TestimonialCard";
 import { REALIZACJE } from "@/lib/realizacje";
 import { RealizacjaCard } from "@/components/scs/RealizacjaCard";
+import { SocialLinks } from "@/components/scs/SocialLinks";
 
 const TITLE = "Strona internetowa dla firmy w 48h — SCS Web";
 const DESCRIPTION =
@@ -56,7 +57,7 @@ export const Route = createFileRoute("/")({
           url: "https://scsweb.pl",
           telephone: "+48 664 013 998",
           email: "kamil@scsweb.pl",
-          sameAs: [GOOGLE_PROFILE_URL],
+          sameAs: [GOOGLE_PROFILE_URL, FACEBOOK_URL, INSTAGRAM_URL],
           founder: { "@type": "Person", name: "Kamil Pietraszko" },
           address: {
             "@type": "PostalAddress",
@@ -934,6 +935,7 @@ function Index() {
                 Strony internetowe w Twojej okolicy
               </a>
             </p>
+            <SocialLinks />
           </div>
           <div className="space-y-1 md:text-right">
             <p className="text-foreground">Kamil Pietraszko</p>
