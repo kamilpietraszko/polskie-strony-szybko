@@ -66,7 +66,8 @@ export const REALIZACJE: Realizacja[] = [
     tag: "Projekt własny",
     desc: "Działający sklep internetowy z katalogiem produktów, koszykiem i płatnościami online. Zbudowany i prowadzony przeze mnie — to moja własna firma, nie zlecenie.",
     shot: "/realizacje/wygodnia.jpg",
-    shotAlt: "Strona główna wygodnia.pl — sklep internetowy z artykułami do domu",
+    shotAlt: "Strona główna wygodnia.pl — fotele i krzesła w salonie",
+    caseHref: "/realizacje/wygodnia/",
   },
   {
     name: "Szkolniaki",
