@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { PageShell } from "@/components/scs/PageShell";
 import { WPISY } from "@/lib/blog";
 
@@ -221,12 +221,12 @@ function WpisRuchZGoogle() {
             >
               Zamów darmowy projekt
             </a>
-            <Link
-              to="/kalkulator"
+            <a
+              href="/kalkulator/"
               className="inline-flex min-h-[52px] items-center justify-center border border-hairline-strong px-7 text-base font-medium tracking-wide transition-colors hover:border-foreground/45"
             >
               Policz cenę w kalkulatorze
-            </Link>
+            </a>
           </div>
         </div>
       </section>
