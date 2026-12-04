@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
 import { MobileBar } from "@/components/scs/MobileBar";
 import { SocialLinks } from "@/components/scs/SocialLinks";
-import { NAV_SUBPAGE, GOOGLE_PROFILE_URL } from "@/lib/nav";
+import { NAV_SUBPAGE, GOOGLE_PROFILE_URL, WYGODNIA_URL } from "@/lib/nav";
 
 export function PageShell({ children }: { children: ReactNode }) {
   return (
@@ -57,6 +57,17 @@ export function PageShell({ children }: { children: ReactNode }) {
               </a>
             </p>
             <SocialLinks />
+            <p className="mt-4">
+              Nasze projekty:{" "}
+              <a
+                href={WYGODNIA_URL}
+                target="_blank"
+                rel="noopener"
+                className="underline underline-offset-8 transition-colors hover:text-foreground"
+              >
+                Wygodnia.pl
+              </a>
+            </p>
           </div>
           <div className="space-y-1 md:text-right">
             <p className="text-foreground">Kamil Pietraszko</p>
