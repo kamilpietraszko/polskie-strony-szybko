@@ -56,6 +56,11 @@ export function PageShell({ children }: { children: ReactNode }) {
                 Strony internetowe w Twojej okolicy
               </a>
             </p>
+            <p className="mt-3">
+              <a href="/blog/" className="underline underline-offset-8 transition-colors hover:text-foreground">
+                Blog
+              </a>
+            </p>
             <SocialLinks />
             <p className="mt-4">
               Nasze projekty:{" "}
