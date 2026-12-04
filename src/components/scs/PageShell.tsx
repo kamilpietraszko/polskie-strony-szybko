@@ -52,7 +52,7 @@ export function PageShell({ children }: { children: ReactNode }) {
             <p className="display text-base font-bold text-foreground">SCS Web</p>
             <p className="mt-2">Strony internetowe dla lokalnych firm</p>
             <p className="mt-3">
-              <a href="/strony-internetowe" className="underline underline-offset-8 transition-colors hover:text-foreground">
+              <a href="/strony-internetowe/" className="underline underline-offset-8 transition-colors hover:text-foreground">
                 Strony internetowe w Twojej okolicy
               </a>
             </p>
