@@ -50,3 +50,13 @@ export const GOOGLE_PROFILE_URL = "https://maps.google.com/?cid=1492073920114073
  */
 export const FACEBOOK_URL = "https://www.facebook.com/scswebpl";
 export const INSTAGRAM_URL = "https://www.instagram.com/scsweb.pl/";
+
+/**
+ * Sklep internetowy Wygodnia.pl — projekt własny Kamila.
+ * W stopce ma być DOKŁADNIE JEDEN link z tym adresem i anchorem marki
+ * („Wygodnia.pl"). Nie dopisujemy tu fraz typu „krzesła do jadalni" —
+ * powtarzany w stopce na każdej podstronie anchor z frazą to klasyczny
+ * sygnał schematu linkowego, za który Google karze obie domeny.
+ * Linki z frazami mają swoje miejsce: w treści /realizacje/wygodnia/.
+ */
+export const WYGODNIA_URL = "https://wygodnia.pl";
