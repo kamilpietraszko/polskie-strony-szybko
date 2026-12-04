@@ -403,7 +403,7 @@ function Index() {
                   <span aria-hidden="true">→</span>
                 </a>
                 <a
-                  href="/kalkulator"
+                  href="/kalkulator/"
                   className="inline-flex min-h-[56px] items-center justify-center gap-3 border border-foreground px-10 py-4 text-base font-medium transition-all duration-200 hover:-translate-y-0.5 hover:bg-foreground hover:text-background"
                 >
                   Policz swoją wycenę
@@ -788,7 +788,7 @@ function Index() {
                 </p>
               </div>
               <a
-                href="/kalkulator"
+                href="/kalkulator/"
                 className="inline-flex min-h-[56px] shrink-0 items-center justify-center gap-3 bg-foreground px-8 py-4 text-base font-medium tracking-wide text-background transition-all duration-200 hover:-translate-y-0.5 hover:opacity-90"
               >
                 Policz swoją wycenę
@@ -931,7 +931,7 @@ function Index() {
             <p className="display text-base font-bold text-foreground">SCS Web</p>
             <p className="mt-2">Strony internetowe dla lokalnych firm</p>
             <p className="mt-3">
-              <a href="/strony-internetowe" className="underline underline-offset-8 transition-colors hover:text-foreground">
+              <a href="/strony-internetowe/" className="underline underline-offset-8 transition-colors hover:text-foreground">
                 Strony internetowe w Twojej okolicy
               </a>
             </p>
