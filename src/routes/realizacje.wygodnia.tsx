@@ -85,7 +85,7 @@ function WygodniaPage() {
               Shopify, meble i rzeczy do porządku w domu
             </h2>
             <p className="mt-6 leading-relaxed text-muted-foreground">
-              Sklep stoi na Shopify. Dzisiaj ma 96 kart produktów i 24 kategorie — od mebli po
+              Sklep stoi na Shopify. Na 4 grudnia 2026 ma w sprzedaży 96 kart produktów i 24 kategorie — od mebli po
               przechowywanie, pranie i pokój dziecka. Największa część asortymentu to meble do
               jadalni i salonu, więc to tam poszło najwięcej pracy: osobne kategorie na{" "}
               <a
@@ -115,7 +115,7 @@ function WygodniaPage() {
               Poradnik zakupowy zamiast opisów o niczym
             </h2>
             <p className="mt-6 leading-relaxed text-muted-foreground">
-              Na blogu sklepu jest dziś 22 artykuły i żaden z nich nie jest tekstem „o firmie".
+              Na blogu sklepu jest 22 artykuły i żaden z nich nie jest tekstem „o firmie".
               Każdy odpowiada na jedno pytanie, które klient i tak sobie zadaje przed zakupem,
               i odpowiada liczbami. Ile centymetrów musi zostać między siedziskiem a blatem.{" "}
               <a
