@@ -21,7 +21,7 @@ import { HydroPreview, AutoPreview, DachPreview } from "@/components/scs/DemoPre
 import { ContactForm } from "@/components/scs/ContactForm";
 import { MobileBar } from "@/components/scs/MobileBar";
 import { TESTIMONIALS } from "@/lib/testimonials";
-import { NAV, GOOGLE_PROFILE_URL, FACEBOOK_URL, INSTAGRAM_URL } from "@/lib/nav";
+import { NAV, GOOGLE_PROFILE_URL, FACEBOOK_URL, INSTAGRAM_URL, WYGODNIA_URL } from "@/lib/nav";
 import { BRANZE } from "@/lib/branze";
 import { TestimonialCard } from "@/components/scs/TestimonialCard";
 import { REALIZACJE } from "@/lib/realizacje";
@@ -936,6 +936,17 @@ function Index() {
               </a>
             </p>
             <SocialLinks />
+            <p className="mt-4">
+              Nasze projekty:{" "}
+              <a
+                href={WYGODNIA_URL}
+                target="_blank"
+                rel="noopener"
+                className="underline underline-offset-8 transition-colors hover:text-foreground"
+              >
+                Wygodnia.pl
+              </a>
+            </p>
           </div>
           <div className="space-y-1 md:text-right">
             <p className="text-foreground">Kamil Pietraszko</p>
